@@ -1,0 +1,10 @@
+{
+  "object": "ACTIVE-OF-LOOPS ECXI-Thire longitudinal",
+  "job_script": "ecxi_thire_longitudinal.py",
+  "period_s": 400,
+  "period_bound": "400s \u00b1 60s (scheduler tick)",
+  "repo": "https://github.com/energycapitalx0/thire",
+  "dest": "PRODUCTIZATION-ECXI-THIRE/longitudinal-thire/",
+  "latest_wave": 1,
+  "ts": "2026-12-23T18:59:36Z"
+}
