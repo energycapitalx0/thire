@@ -172,5 +172,10 @@
     "prodloop": "/opt/data/ECXI-VERTEXAI-TRAINING-20261222/results/thire-prodloop",
     "rr_thire": "/opt/data/ECXI-VERTEXAI-TRAINING-20261222/results/rr-thire",
     "nas_thire": "ECXINASX thire/ pack plane"
-  }
+  },
+  "pushed": true,
+  "head": "cca109a411a8",
+  "remote_head": "cca109a411a8",
+  "unarchive": "performed 2026-12-23 (was archived=True; admin PATCH archived=false)",
+  "verified_ts": "2026-12-23T19:00:22Z"
 }
