@@ -1,0 +1,26 @@
+{
+  "object": "ECXIBOT-THIRE-KLOUD-DOCS-PENTEST-CORE-OE-BIND",
+  "ts": "2026-12-25T15:11:21Z",
+  "series": "ECXIOSX-ECXIBOT-CORE-OE-THIRE-KLOUD-DOCS-PENTEST-WIRE-20261225",
+  "dual_name": "ecxibots//cipherbots",
+  "mo": "THIRE-CONTROLLER-360",
+  "class": "CORE_KNOWLEDGE_RUNTIME",
+  "substrates": [
+    "https://github.com/energycapitalx0/thire",
+    "https://github.com/energycapitalx0/thire/tree/main/PRODUCTIZATION-ECXI-THIRE",
+    "https://github.com/energycapitalx0/kloud",
+    "https://github.com/energycapitalx0/docs",
+    "https://github.com/energycapitalx0/_non_collabs2"
+  ],
+  "stacks": [
+    "traefik",
+    "authentik-lqhe",
+    "globexdata-appstack",
+    "perplexica-xlet"
+  ],
+  "pentest_trees_n": 24,
+  "all_core_up": true,
+  "cap_suppress": true,
+  "hud_gateway_code": "LIVE",
+  "attribution": "POWERED BY ECXI \u00b7 MANAGED BY ENERGY CAPITAL LLC"
+}

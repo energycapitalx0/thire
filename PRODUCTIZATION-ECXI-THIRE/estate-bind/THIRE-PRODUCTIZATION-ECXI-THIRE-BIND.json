@@ -1,0 +1,11 @@
+{
+  "object": "THIRE-PRODUCTIZATION-ECXI-THIRE-BIND",
+  "path": "PRODUCTIZATION-ECXI-THIRE",
+  "url": "https://github.com/energycapitalx0/thire/tree/main/PRODUCTIZATION-ECXI-THIRE",
+  "n_waves": 35,
+  "n_receipts": 35,
+  "latest_wave": "WAVE-0035.json",
+  "latest_receipt": "RECEIPT-THIRE-LONGITUDINAL-WAVE-0035.json",
+  "active_of_loops": true,
+  "head_at_wire": "1f1d5731ce6382dc02bb564f87191349df2f248e"
+}

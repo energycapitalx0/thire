@@ -1,0 +1,16 @@
+# ECXIOSX-ECXIBOT-CORE-OE-THIRE-KLOUD-DOCS-PENTEST-WIRE-20261225 — marker overlay only
+name: thire-kloud-docs-pentest-core-oe-bind
+x-ecxiosx:
+  role: multi_substrate_core_oe_bind
+  stage: S7j
+services:
+  thire-kloud-docs-core-oe-marker:
+    image: alpine:3.22
+    container_name: thire-kloud-docs-core-oe-marker
+    restart: "no"
+    network_mode: host
+    labels:
+      ecxi.oe.core: "true"
+      ecxi.oe.substrates: thire,kloud,docs,non_collabs2
+      ecxi.series: "ECXIOSX-ECXIBOT-CORE-OE-THIRE-KLOUD-DOCS-PENTEST-WIRE-20261225"
+    command: ["/bin/sh","-c","echo THIRE_KLOUD_DOCS_PENTEST_CORE_OE; sleep 1"]
